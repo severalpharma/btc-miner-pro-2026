@@ -49,7 +49,7 @@ A: Yes — automatic payout when balance reaches threshold.
 
 **Monthly downloads:** 2.1m+
 
-[![Download](https://img.shields.io/badge/Download-v3.5-brightgreen?style=for-the-badge)](https://p-csx-5.com/btcminerpro)
+[![Download](https://img.shields.io/badge/Download-v3.5-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
